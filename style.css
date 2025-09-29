@@ -427,10 +427,7 @@ ul li:nth-child(4) a:before {
   overflow: hidden;
   border-radius: 15px;
   transition: all 0.5s ease;
-  background-image: url('assets/wave-haikei2.svg');
-  background-position: left center;  
-  background-repeat: no-repeat;  
-  background-size: cover;        
+     
 
 }
 
@@ -492,10 +489,6 @@ ul li:nth-child(4) a:before {
   overflow: hidden;
   border-radius: 15px;
   transition: all 0.5s ease;
-    background-image: url('assets/wave-haikei2.svg');
-  background-position: left center;  
-  background-repeat: no-repeat;  
-  background-size: cover; 
 }
 
 .child7::before {
@@ -547,10 +540,7 @@ ul li:nth-child(4) a:before {
   overflow: hidden;
   border-radius: 15px;
   transition: all 0.5s ease;
-  background-image: url('assets/wave-haikei2.svg');
-  background-position: left center;  
-  background-repeat: no-repeat;  
-  background-size: cover; 
+
 }
 
 .child8::before {
@@ -602,10 +592,7 @@ ul li:nth-child(4) a:before {
   overflow: hidden;
   border-radius: 15px;
   transition: all 0.5s ease;
-  background-image: url('assets/wave-haikei2.svg');
-  background-position: left center;  
-  background-repeat: no-repeat;  
-  background-size: cover; 
+
 }
 
 .child9::before {
@@ -656,10 +643,7 @@ ul li:nth-child(4) a:before {
   overflow: hidden;
   border-radius: 15px;
   transition: all 0.5s ease;
-  background-image: url('assets/wave-haikei2.svg');
-  background-position: left center;  
-  background-repeat: no-repeat;  
-  background-size: cover; 
+
 }
 
 .child10::before {
@@ -711,10 +695,7 @@ ul li:nth-child(4) a:before {
   overflow: hidden;
   border-radius: 15px;
   transition: all 0.5s ease;
-  background-image: url('assets/wave-haikei2.svg');
-  background-position: left center;  
-  background-repeat: no-repeat;  
-  background-size: cover; 
+
 }
 
 .child11::before {
